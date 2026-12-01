@@ -1,15 +1,15 @@
 {
     "urls": [
-	    {
-	      "name": "Easy（备用）",
-	      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
-	    },
-	    {
-	      "name": "Easy（时有攻击）",
-	      "url": "https://15318.kstore.space/easy.jpg"
-	    },
+    {
+      "name": "Easy（已恢复）",
+      "url": "https://15318.kstore.space/easytv.jpg"
+    },
+    {
+      "name": "Easy（备用）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+    },
         {
-            "name": "防失联公众号：熵侦（shāng zhēn），此处无接口，2026-11-30更新",
+            "name": "防失联公众号：熵侦（shāng zhēn），此处无接口，2026-12-01更新",
             "url": ""
         },
         {
