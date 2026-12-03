@@ -1,5 +1,5 @@
 {
-    "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261201/Cqtp/0X0/easy12.01.png;md5;aa08f91ddf5518934a6f13948f0974ba",
+    "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261203/jSVh/0X0/easy12.02.png;md5;c6b30559d6070466f8d4c34ae7ef46f7",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic2.ziyuan.wang/user/Easy/2026/11/easy1_856a9fd04a026.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -26,7 +26,7 @@
         },
         {
             "key": "本地",
-            "name": "本机影库 | 12.01",
+            "name": "本机影库 | 12.02-2",
             "type": 3,
             "api": "csp_LocalFile"
         },
@@ -249,13 +249,22 @@
             "timeout": 60
         },
         {
+            "key": "立播",
+            "name": "立即播 | 4K",
+            "type": 3,
+            "api": "csp_Libvio",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": "https://www.libvio.to",
+            "timeout": 60
+        },
+        {
             "key": "搬运",
             "name": "货运 | 4K",
             "type": 3,
             "api": "csp_BanYunDao",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "timeout": 60
         },
         {
@@ -265,7 +274,6 @@
             "api": "csp_4KZhinan",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "ext": {
                 "site": [
                     "https://4kzn.cc"
@@ -280,7 +288,6 @@
             "api": "csp_4KZhinan",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "ext": {
                 "site": [
                     "https://4kxc.com"
@@ -295,7 +302,6 @@
             "api": "csp_HDmoli",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "ext": {
                 "site": [
                     "https://www.hdmoli.me",
@@ -311,7 +317,6 @@
             "api": "csp_AiPan",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "timeout": 60
         },
         {
@@ -321,7 +326,6 @@
             "api": "csp_Yidong4K",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
             "timeout": 60
         },
         {
@@ -350,16 +354,6 @@
             "type": 3,
             "api": "csp_AppHT",
             "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "枫叶影视",
-            "name": "红枫 | 免扫4K",
-            "type": 3,
-            "api": "csp_AppFENGYE",
-            "searchable": 1,
-            "changeable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
@@ -911,13 +905,6 @@
             "api": "csp_XingChen"
         },
         {
-            "key": "旺旺影视",
-            "name": "兴旺 | 影视",
-            "type": 3,
-            "api": "csp_Wwys",
-            "ext": "https://vip.wwgz.cn:5200"
-        },
-        {
             "key": "独播影视",
             "name": "独映 | 影视",
             "type": 3,
@@ -928,6 +915,16 @@
             "name": "葵花籽 | 影视",
             "type": 3,
             "api": "csp_Gz360"
+        },
+        {
+            "key": "厂长影视",
+            "name": "厂主 | 影视",
+            "type": 3,
+            "api": "csp_Czsapp",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "https://www.4kcz.com"
         },
         {
             "key": "金牌影视",
@@ -1007,12 +1004,6 @@
             "api": "csp_AnimeTsukimi"
         },
         {
-            "key": "稀饭动漫",
-            "name": "米粥 | 动漫",
-            "type": 3,
-            "api": "csp_AnimeXifan"
-        },
-        {
             "key": "巴士动漫",
             "name": "公交 | 动漫",
             "type": 3,
@@ -1035,18 +1026,6 @@
             "name": "漫画邦 | 动漫",
             "type": 3,
             "api": "csp_AnimeGHG"
-        },
-        {
-            "key": "荐片",
-            "name": "推影 | 磁力",
-            "api": "csp_JianPian",
-            "type": 3,
-            "ext": {
-                "site": [
-                    "https://www.whhyn.com",
-                    "https://www.zxfmj.com"
-                ]
-            }
         },
         {
             "key": "New6v",
