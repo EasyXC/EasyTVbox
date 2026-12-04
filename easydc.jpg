@@ -1,13 +1,13 @@
 {
     "urls": [
-    {
-      "name": "Easy（已恢复）",
-      "url": "https://15318.kstore.space/easytv.jpg"
-    },
-    {
-      "name": "Easy（备用）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
-    },
+        {
+            "name": "Easy（主力）",
+            "url": "https://15318.kstore.space/easytv.jpg"
+        },
+        {
+            "name": "Easy（备用）",
+            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+        },
         {
             "name": "防失联公众号：熵侦（shāng zhēn），此处无接口，2026-12-01更新",
             "url": ""
@@ -16,25 +16,13 @@
             "name": "饭太硬",
             "url": "http://www.饭太硬.cc/tv"
         },
-		{
-			"name": "摸鱼儿",
-			"url": "http://www.y456y.com"
-		},
         {
-            "name": "王二小放牛娃",
-            "url": "http://tvbox.王二小放牛娃.top"
-        },
-        {
-            "name": "菜妮丝",
-            "url": "https://tv.菜妮丝.top"
+            "name": "摸鱼儿",
+            "url": "http://www.y456y.com"
         },
         {
             "name": "嗷呜",
-            "url": "https://9763.kstore.space/aowu.json"
-        },
-        {
-            "name": "香雅情",
-            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+            "url": "http://www.嗷呜.cc/tv"
         },
         {
             "name": "哈基米",
