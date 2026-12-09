@@ -1503,6 +1503,14 @@
             "playerType": 2
         },
         {
+            "name": "央广",
+            "type": 0,
+            "url": "http://129.204.52.87:1800",
+            "timeout": 10,
+            "changeable": 1,
+            "playerType": 2
+        },
+        {
             "name": "央广-聚合",
             "type": 0,
             "url": "http://45.192.97.170:5211/801210",
