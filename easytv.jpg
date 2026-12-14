@@ -224,6 +224,24 @@
             "timeout": 60
         },
         {
+            "key": "七味",
+            "name": "七味 | 4K",
+            "type": 3,
+            "api": "csp_Qiwei",
+            "searchable": 1,
+            "quickSearch": 0,
+            "ext": {
+                "site": [
+                    "https://www.75avi.com",
+                    "https://www.75mkv.com",
+                    "https://www.75dvd.com",
+                    "https://www.75film.com",
+                    "https://www.75dyw.com"
+                ]
+            },
+            "timeout": 60
+        },
+        {
             "key": "立播",
             "name": "立即播 | 4K",
             "type": 3,
