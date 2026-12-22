@@ -1,5 +1,5 @@
 {
-    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261221/ZVC3/0X0/easy12.21.png;md5;9f06d14f985ad1cd1c8853aa29e283cd",
+    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261222/lZt3/0X0/easy12.22.png;md5;65595ad82b08ccd88b5b520535e4bb19",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic2.ziyuan.wang/user/Easy/2026/12/easy-logo-loop_a38b8491c1767.gif",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -13,7 +13,7 @@
         },
         {
             "key": "配置中心",
-            "name": "配置中心 | 本接口免费",
+            "name": "配置中心 | 本地包",
             "type": 3,
             "api": "csp_Config",
             "searchable": 0,
@@ -26,7 +26,7 @@
         },
         {
             "key": "本地",
-            "name": "本机影库 | 12.21",
+            "name": "本机影库 | 12.22",
             "type": 3,
             "api": "csp_LocalFile"
         },
@@ -389,23 +389,6 @@
             "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
         },
         {
-            "key": "多多影视",
-            "name": "满满 | 免扫4K",
-            "type": 3,
-            "api": "csp_YunDuo",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "host": "https://323433ssdfd.top",
-                "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
-                "aid": "com.web.player",
-                "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
-                "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
-                "sign": "ddtvf65f3a83d6d9ad6f"
-            }
-        },
-        {
             "key": "韩圈",
             "name": "韩流 | 免扫4K",
             "type": 3,
@@ -413,6 +396,23 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
+        },
+        {
+            "key": "多多",
+            "name": "满满 | 免扫4K",
+            "type": 3,
+            "api": "csp_YunDuo",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "host": "https://dduotv.com",
+                "id": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+                "dev": "com.web.player",
+                "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+                "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+                "web-sign": "ddtvf65f3a83d8d9ad6f"
+            }
         },
         {
             "key": "师兄",
