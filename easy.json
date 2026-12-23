@@ -1,5 +1,5 @@
 {
-    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/p0Ek/0X0/easy12.23.png;md5;e20d87fe424fb7cf6e3e18a855332f4a",
+    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png;md5;4180420526d70160333d3badbbaf05fe",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic2.ziyuan.wang/user/Easy/2026/12/easy-logo-loop_a38b8491c1767.gif",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -26,7 +26,7 @@
         },
         {
             "key": "本地",
-            "name": "本机影库 | 12.23",
+            "name": "本机影库 | 12.23-1",
             "type": 3,
             "api": "csp_LocalFile"
         },
@@ -266,8 +266,8 @@
             "quickSearch": 1,
             "ext": {
                 "site": [
-                    "https://www.hdmoli.me",
-                    "https://www.hdmoli.org"
+                    "https://www.hdmoli.com",
+                    "https://www.hdmoli.pro"
                 ]
             },
             "timeout": 60
@@ -559,6 +559,19 @@
                 "dataIv": "oW5UxZ5kWVr1DI69",
                 "init": "initV122",
                 "ua": "okhttp/3.10.0"
+            }
+        },
+        {
+            "key": "星缘",
+            "name": "星缘 | 免扫4K",
+            "type": 3,
+            "api": "csp_AppGet",
+            "searchable": 1,
+            "changeable": 1,
+            "ext": {
+                "site": "https://ys.vidz.asia/yz.txt",
+                "dataKey": "29f93259f461f29c",
+                "dataIv": "29f93259f461f29c"
             }
         },
         {
