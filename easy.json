@@ -1,5 +1,5 @@
 {
-    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261222/lZt3/0X0/easy12.22.png;md5;65595ad82b08ccd88b5b520535e4bb19",
+    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/p0Ek/0X0/easy12.23.png;md5;e20d87fe424fb7cf6e3e18a855332f4a",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic2.ziyuan.wang/user/Easy/2026/12/easy-logo-loop_a38b8491c1767.gif",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -13,7 +13,7 @@
         },
         {
             "key": "配置中心",
-            "name": "配置中心 | 本地包",
+            "name": "配置中心 | 本接口免费",
             "type": 3,
             "api": "csp_Config",
             "searchable": 0,
@@ -26,7 +26,7 @@
         },
         {
             "key": "本地",
-            "name": "本机影库 | 12.22",
+            "name": "本机影库 | 12.23",
             "type": 3,
             "api": "csp_LocalFile"
         },
@@ -398,7 +398,7 @@
             "filterable": 1
         },
         {
-            "key": "多多",
+            "key": "多多apk",
             "name": "满满 | 免扫4K",
             "type": 3,
             "api": "csp_YunDuo",
@@ -539,9 +539,9 @@
             "searchable": 1,
             "changeable": 1,
             "ext": {
-                "url": "http://103.217.190.91:5566",
-                "dataKey": "hagYExMdMkeWfemK",
-                "dataIv": "hagYExMdMkeWfemK",
+                "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+                "dataKey": "URTv126FWgep6QQy",
+                "dataIv": "URTv126FWgep6QQy",
                 "init": "initV122",
                 "ua": "okhttp/3.10.0"
             }
@@ -1132,18 +1132,6 @@
             "name": "翔球 | 体育",
             "type": 3,
             "api": "csp_SportsFeiqiu",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0,
-            "style": {
-                "type": "list"
-            }
-        },
-        {
-            "key": "瓜子体育",
-            "name": "葵花籽 | 体育",
-            "type": 3,
-            "api": "csp_SportsGuazi",
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
