@@ -1,5 +1,5 @@
 {
-    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261225/ltfI/0X0/easy12.25-2.png;md5;4fd4b55285232aff5e25cae50d8b2624",
+    "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261227/SwXQ/0X0/easy12.26.png;md5;1cb9bdf053cdfee58347435dc2cff4d5",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic2.ziyuan.wang/user/Easy/2026/12/easy-logo-loop_a38b8491c1767.gif",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -26,7 +26,7 @@
         },
         {
             "key": "本地",
-            "name": "本机影库 | 12.25-2",
+            "name": "本机影库 | 12.26",
             "type": 3,
             "api": "csp_LocalFile"
         },
